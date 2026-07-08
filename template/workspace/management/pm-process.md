@@ -4,6 +4,20 @@ How the Project Manager / Lead runs this project, in two views: the **project li
 (start → close) and the **recurring cadence** (the daily/weekly/sprint rhythm). For the
 sprint mechanics specifically, see `scrum/sprint-process.md`.
 
+## At a glance
+
+```text
+  INITIATE ──▶ PLAN ──▶ EXECUTE & CONTROL ──▶ CLOSE
+  charter      plan      sprint loop ↺          release
+  raci         backlog   (repeats each          closure
+  kickoff      roadmap    sprint)               lessons
+
+  MONITOR & REPORT runs continuously across all phases:
+  /dashboard · /status-report · /risk-review · pm-velocity-analysis
+```
+
+The **EXECUTE & CONTROL** phase is the sprint loop — see `scrum/sprint-process.md`.
+
 ## Project lifecycle
 
 **1. Initiate — stand the project up**

@@ -7,6 +7,22 @@ Two anchors to remember:
 - **`sprints/sprint-NN/planning.md` is the sprint's home** — goal → plan → risks → impediments → outcome.
 - **The live task board lives in your tracker** (Jira / Backlog / GitHub Projects), synced via `/sync-backlog`.
 
+## At a glance
+
+```text
+  ┌─► refine backlog ........ /refine-backlog       (continuous, before planning)
+  │
+  │   ── sprint ──
+  │   1. open ............... /new-sprint      →  sprints/sprint-NN/
+  │   2. plan ............... /plan-sprint     →  planning.md  (goal · plan · risks)
+  │   3. run (daily) ........ /standup         →  impediments + tracker board
+  │      mid-sprint ......... /sprint-health   →  burndown.md
+  │   4. review ............. /sprint-review   →  review.md · outcome · velocity
+  │   5. retro .............. /retro           →  retrospective.md
+  │
+  └──────────────── repeat next sprint ◀────────────────┘
+```
+
 ## The lifecycle
 
 **0. Before the sprint (continuous) — refine**
