@@ -12,4 +12,4 @@ description: Use when responding to a production incident and running a blameles
 
 **After (blameless postmortem):**
 5. Write up: timeline, impact, root cause, what went well/badly, action items with owners.
-6. Feed actions into the backlog and `risk-register.md`. Focus on systems, not blame.
+6. Feed actions into the backlog and `risk-management.md`. Focus on systems, not blame.

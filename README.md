@@ -14,6 +14,7 @@ Claude Code integration (context files, PM slash commands, and role skills) from
 ├── .claude/commands/             # PM slash commands (see below)
 ├── .claude/skills/               # role skills: dev- / qc- / pm- (see below)
 ├── management/                   # ── git repo ── the PM home base
+│   ├── pm-process.md             #   PM workflow: lifecycle + cadence
 │   ├── charter.md                #   why the project exists
 │   ├── stakeholders.md           #   who cares / decides
 │   ├── project-plan.md           #   milestones, timeline, backlog
@@ -22,6 +23,7 @@ Claude Code integration (context files, PM slash commands, and role skills) from
 │   ├── risk-register.md          #   risks, scoring, issues
 │   ├── communication-plan.md     #   meeting/report cadence & channels
 │   ├── scrum/                    #   Agile-Scrum layer (see below)
+│   │   ├── sprint-process.md     #     end-to-end sprint workflow (read first)
 │   │   ├── README.md             #     cadence, roles, how the team runs
 │   │   ├── product-backlog.md    #     user stories, epics, story points
 │   │   ├── sprint-backlog.md     #     current sprint board + impediments

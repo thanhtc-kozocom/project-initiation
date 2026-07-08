@@ -10,10 +10,15 @@ building, *who* does it, and *how it's going* lives here. This is its own git re
 3. **`project-plan.md`** — milestones, phases, timeline, backlog.
 4. **`team-raci.md`** — the team and who's responsible/accountable for what.
 5. **`workload-resource.md`** — capacity and allocation over time.
-6. **`risk-register.md`** — what could go wrong and what we're doing about it.
+6. **`risk-management.md`** — what could go wrong and what we're doing about it.
 7. **`communication-plan.md`** — cadence of meetings/reports and channels.
 8. **`scrum/`** — the Agile-Scrum operating layer (backlog, sprints, DoR/DoD, velocity).
-   Start at `scrum/README.md`.
+   Start at `scrum/sprint-process.md` (how a sprint runs), then `scrum/README.md`.
+
+## How the PM works
+
+- **`pm-process.md`** — the PM workflow: project lifecycle (initiate → plan → execute →
+  monitor → close) + the daily/weekly/sprint cadence. Read this to see how it all fits.
 
 ## At a glance
 

@@ -36,4 +36,4 @@
 
 ---
 _Sources: `scrum/sprints/sprint-NN/planning.md`, `scrum/sprints/index.md`, `scrum/velocity-and-metrics.md`,
-`risk-register.md`, `project-plan.md`, `workload-resource.md`._
+`risk-management.md`, `project-plan.md`, `workload-resource.md`._

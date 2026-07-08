@@ -278,7 +278,7 @@ Produce a test plan with:
 3. **Environments & data** — where testing runs; test data needed.
 4. **Entry criteria** — what must be true to start (e.g. build deployed, DoR met).
 5. **Exit criteria** — when testing is "done" (e.g. all P1/P2 passed, no open blockers).
-6. **Risks** — areas most likely to break; prioritize testing there. Link `../risk-register.md`.
+6. **Risks** — areas most likely to break; prioritize testing there. Link `../risk-management.md`.
 7. **Deliverables** — test cases, bug reports, a sign-off note.
 
 Base scope on the acceptance criteria in `management/scrum/product-backlog.md`.
@@ -505,7 +505,7 @@ Prepare a kickoff covering:
 2. **What** — scope in/out, high-level milestones (`project-plan.md`).
 3. **Who** — team, roles, RACI (`team-raci.md`), stakeholders.
 4. **How** — Scrum cadence (`scrum/README.md`), tracker, communication plan, DoR/DoD.
-5. **Risks & dependencies** known at the start (`risk-register.md`).
+5. **Risks & dependencies** known at the start (`risk-management.md`).
 
 Output: shared understanding + action items. Record decisions in `management/decisions/`.
 EOF
@@ -564,7 +564,7 @@ make_skill pm-dependency-tracking \
 1. Identify dependencies: what you need, from whom, by when (internal teams, vendors, APIs).
 2. Log each in `project-plan.md`: item, provider, needed-by date, status, owner.
 3. Confirm commitments early — don't assume. Chase before it's late.
-4. Have a fallback per dependency if it slips (stub, mock, re-sequence); link `risk-register.md`.
+4. Have a fallback per dependency if it slips (stub, mock, re-sequence); link `risk-management.md`.
 5. Surface at-risk dependencies in status reports and standups.
 EOF
 
@@ -730,7 +730,7 @@ make_skill ops-incident \
 
 **After (blameless postmortem):**
 5. Write up: timeline, impact, root cause, what went well/badly, action items with owners.
-6. Feed actions into the backlog and `risk-register.md`. Focus on systems, not blame.
+6. Feed actions into the backlog and `risk-management.md`. Focus on systems, not blame.
 EOF
 
 make_skill ops-rollback \
@@ -840,7 +840,7 @@ make_skill sec-threat-model \
 3. Rate each by likelihood × impact.
 4. Define a mitigation for each meaningful threat (authn, validation, encryption, rate-limit,
    least privilege, auditing).
-5. Record in `management/decisions/`; feed high risks into `risk-register.md`.
+5. Record in `management/decisions/`; feed high risks into `risk-management.md`.
 EOF
 
 make_skill sec-review \

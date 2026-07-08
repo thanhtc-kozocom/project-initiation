@@ -27,7 +27,16 @@
 | **Committed total** |               | **<pts>** |       |                      |
 
 - Commitment check: committed `<pts>` vs. planning capacity / velocity `<pts>` — within capacity?
-- Sprint-specific risks / dependencies: <...>
+- Sprint-specific dependencies: <...>
+
+## Sprint risks
+> Risks specific to this sprint. Score P×I (1–5 each): **≥15 red · 8–14 amber · <8 green.**
+> Promote anything significant, cross-sprint, or persisting up to the project summary
+> `../../../risk-management.md` (note the source sprint there).
+
+| ID   | Risk (cause → effect)          | P | I | Score | Mitigation            | Owner     | Status |
+| ---- | ------------------------------ | - | - | ----- | --------------------- | --------- | ------ |
+| SR-1 | <e.g. new API unknown → delay> | 3 | 3 | 9     | Spike it early sprint | <fill-in> | Open   |
 
 ## Impediments / blockers
 | # | Blocker                    | Blocking | Owner (to clear) | Raised       | Status |
@@ -49,5 +58,5 @@
 - **Goal met?** ✅ / ⚠ partly / ❌ — <why>
 
 ## Links
-- Review / demo → `review.md`   ·   Retrospective → `retrospective.md`
+- Burndown → `burndown.md`   ·   Review / demo → `review.md`   ·   Retro → `retrospective.md`
 - Record this sprint's velocity in `../../velocity-and-metrics.md`

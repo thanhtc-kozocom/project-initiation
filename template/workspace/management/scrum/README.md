@@ -3,6 +3,9 @@
 How this team runs Agile-Scrum. This folder is the operating layer that sits on top of the
 plan in `../project-plan.md` (milestones/roadmap) and the team in `../team-raci.md`.
 
+> **New here?** Read `sprint-process.md` for the end-to-end sprint workflow (phase → command
+> → file), then this file for the cadence.
+
 ## Roles
 
 | Scrum role      | Who       | Owns                                                   |
@@ -30,6 +33,7 @@ plan in `../project-plan.md` (milestones/roadmap) and the team in `../team-raci.
 
 | File                          | What it is                                             |
 | ----------------------------- | ----------------------------------------------------- |
+| `sprint-process.md`           | The end-to-end sprint workflow (read this first).      |
 | `product-backlog.md`          | Prioritized list of everything wanted (epics, stories).|
 | `sprints/sprint-NN/planning.md` | Each sprint's planning doc: goal, capacity, committed plan, outcome. |
 | `definition-of-ready.md`      | When a story is allowed *into* a sprint.               |

@@ -8,7 +8,7 @@
 - **Nominal capacity** = working days in the period × allocation %.
 - **Planning capacity** = nominal × 0.85 (reserve ~15% for meetings, support, surprises).
 - Never load a person above their planning capacity. Sustained >100% is a schedule risk —
-  log it in `risk-register.md`.
+  log it in `risk-management.md`.
 
 ## Current period: <Sprint N / Week of YYYY-MM-DD>
 

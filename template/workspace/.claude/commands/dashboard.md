@@ -13,7 +13,7 @@ Steps:
    - **Sprint history** — `management/scrum/sprints/index.md` (recent sprints + outcomes).
    - **Velocity** — `management/scrum/velocity-and-metrics.md`: last 3 sprints + average + trend.
    - **Forecast** — remaining backlog points (`scrum/product-backlog.md`) ÷ average velocity.
-   - **Top risks** — the watch list (top 3 by score) from `management/risk-register.md`.
+   - **Top risks** — the watch list (top 3 by score) from `management/risk-management.md`.
    - **Milestones** — the next milestone(s) and status from `management/project-plan.md`.
    - **Capacity flags** — anyone over ~85% in `management/workload-resource.md`.
 2. Assess the **overall RAG status** honestly: 🔴 if the sprint goal or a milestone is at

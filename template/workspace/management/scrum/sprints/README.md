@@ -10,8 +10,9 @@ simply the highest-numbered folder.
 ```
 sprints/
 ├── _TEMPLATE/            # copy this for a new sprint (new-sprint.sh does it for you)
-│   ├── planning.md       # the sprint plan: goal, capacity, committed items,
-│   │                     #   impediments, scope changes, and outcome
+│   ├── planning.md       # the sprint plan: goal, capacity, committed items, sprint
+│   │                     #   risks, impediments, scope changes, and outcome
+│   ├── burndown.md       # points remaining by day (updated daily via /sprint-health)
 │   ├── review.md         # demo notes + stakeholder feedback
 │   └── retrospective.md  # what went well / didn't + improvement actions
 ├── sprint-01/

@@ -25,7 +25,8 @@ The workspace folder itself is not a repo — it just groups them on disk.
    The active tracker is noted in `management/scrum/integrations/ACTIVE.md`.
 2. **Understand the project**: read `management/charter.md` (why we exist) and skim
    `management/project-plan.md` (milestones).
-3. **See how we work**: `management/scrum/README.md` (cadence, roles, ceremonies).
+3. **See how we work**: `management/scrum/sprint-process.md` (end-to-end sprint workflow),
+   then `management/scrum/README.md` (cadence, roles, ceremonies).
 4. **Know who's who**: `management/team-raci.md` (roles + who owns what).
 5. **Get the shape of the system**: `management/docs/architecture.md`.
 6. **Open the workspace root in Claude Code** — the context files and role skills load
@@ -33,7 +34,8 @@ The workspace folder itself is not a repo — it just groups them on disk.
 
 ## How we work (the essentials)
 
-- **Agile-Scrum**, `<N>`-week sprints. Ceremonies + cadence: `management/scrum/README.md`.
+- **Agile-Scrum**, `<N>`-week sprints. Full workflow: `management/scrum/sprint-process.md`;
+  cadence & roles: `management/scrum/README.md`.
 - A story must meet the **Definition of Ready** (`scrum/definition-of-ready.md`) to enter a
   sprint, and the **Definition of Done** (`scrum/definition-of-done.md`) to be "done."
 - Work is tracked in the **product backlog** (`scrum/product-backlog.md`) and synced to the
@@ -69,6 +71,7 @@ The workspace folder itself is not a repo — it just groups them on disk.
 - Skills: `ux-spec`, `ux-design-review`, `ux-usability-test`. Tie designs to acceptance criteria.
 
 ### Project Manager / Lead
+- Start with `management/pm-process.md` — the full PM workflow (lifecycle + cadence).
 - Your cockpit is `management/dashboard.md` (`/dashboard`). Run the sprint loop with
   `/new-sprint` → `/plan-sprint` → `/standup` → `/sprint-health` → `/sprint-review` → `/retro`.
 - Skills: the `pm-*` set (sprint-goal, sprint-capacity, velocity-analysis, and more).
@@ -80,7 +83,7 @@ The workspace folder itself is not a repo — it just groups them on disk.
 | Current status          | `management/dashboard.md`                        |
 | Backlog & sprints       | `management/scrum/`                              |
 | Sprint history          | `management/scrum/sprints/index.md`             |
-| Risks & issues          | `management/risk-register.md`                    |
+| Risks & issues          | `management/risk-management.md`                    |
 | Architecture / API      | `management/docs/`                              |
 | Commands & skills       | `.claude/` (see workspace `README.md`)          |
 

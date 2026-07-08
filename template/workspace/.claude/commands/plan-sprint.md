@@ -18,8 +18,9 @@ Steps:
    - **Capacity check** — committed effort vs. available capacity per person; flag anyone
      over ~85%. Leave ~15% slack.
    - **Dependencies / risks** specific to this sprint.
-3. Write the plan into `management/scrum/sprints/sprint-NN/planning.md` — goal, capacity, and
-   the committed items. Create the folder first with `/new-sprint` if it doesn't exist yet.
+3. Write the plan into `management/scrum/sprints/sprint-NN/planning.md` — goal, capacity,
+   committed items, and the **Sprint risks** identified above (score P×I; promote any big ones
+   to `../../../risk-management.md`). Create the folder first with `/new-sprint` if needed.
 4. Update `management/workload-resource.md` allocations. If a tracker is active, push the
    committed items to its board with `/sync-backlog`.
 5. Show me the plan and flag any over-commitment against velocity or capacity.

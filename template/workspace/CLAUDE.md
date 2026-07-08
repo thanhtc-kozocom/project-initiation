@@ -30,7 +30,7 @@ one for the repo you're working in before making changes.
 | At-a-glance status (cockpit)   | `management/dashboard.md` (`/dashboard`)     |
 | Status / progress              | `management/status-reports/`                 |
 | Who does what / capacity       | `management/team-raci.md`, `workload-resource.md` |
-| Risks / issues                 | `management/risk-register.md`                |
+| Risks / issues                 | `management/risk-management.md`                |
 | Scope / milestones / timeline  | `management/project-plan.md`, `charter.md`   |
 | Backlog / sprints / velocity   | `management/scrum/` (see `scrum/README.md`)  |
 | Role skills (dev/qc/pm/…)      | `.claude/skills/` — auto-invoked by task     |

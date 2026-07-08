@@ -5,7 +5,7 @@ description: Draft a weekly project status report from current project state
 Draft a weekly status report for **{{PROJECT_NAME}}**.
 
 Steps:
-1. Read `management/project-plan.md` (milestones, current phase), `management/risk-register.md`
+1. Read `management/project-plan.md` (milestones, current phase), `management/risk-management.md`
    (top risks), `management/workload-resource.md` (who's loaded), the current sprint
    (`management/scrum/sprints/sprint-NN/planning.md` goal + progress,
    `scrum/sprints/index.md` for the sprint history), and the most recent file in `management/status-reports/` (what was

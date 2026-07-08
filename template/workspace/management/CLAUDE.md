@@ -9,7 +9,7 @@ what the whole team relies on for status and direction.
 - **Preserve history.** For status reports, meetings, decisions, and retros: create a new
   dated file. Never overwrite a past record — they're the audit trail.
 - **Living docs stay living.** `charter.md`, `project-plan.md`, `team-raci.md`,
-  `workload-resource.md`, `risk-register.md` are updated in place. When you change scope,
+  `workload-resource.md`, `risk-management.md` are updated in place. When you change scope,
   timeline, or capacity, update the doc in the same turn you discuss it.
 - **Replace placeholders, don't invent.** `<fill-in>` and `{{PROJECT_NAME}}` mark unknowns.
   If you don't know a value, ask or leave the placeholder — do not fabricate dates, names,
@@ -20,6 +20,11 @@ what the whole team relies on for status and direction.
 
 Probability (1–5) × Impact (1–5) = score. **≥15 red, 8–14 amber, <8 green.** Register is
 always sorted highest-score-first.
+
+**Two levels:** sprint-specific risks live in each sprint's `scrum/sprints/sprint-NN/planning.md`
+(*Sprint risks*); `management/risk-management.md` is the single project-level summary. Promote
+significant/cross-sprint/persisting sprint risks up to the register (with Source = the sprint).
+`/risk-review` covers both.
 
 ## Capacity convention
 
@@ -36,10 +41,10 @@ capacity — the rest absorbs meetings, support, and the unexpected.
 - **Sprint commitment ≤ average velocity** (`scrum/velocity-and-metrics.md`). Don't help
   the user over-commit.
 - **Each sprint is fully separated in its own folder**: `scrum/sprints/sprint-NN/` holds
-  `planning.md` (goal, capacity, committed items, impediments, outcome), `review.md`, and
-  `retrospective.md`. The **live board** (daily task status) is the external tracker, not a
-  local file — sync with `/sync-backlog`. The **current sprint** is the highest-numbered
-  `sprint-NN/` folder. Create
+  `planning.md` (goal, capacity, committed items, sprint risks, impediments, outcome), `burndown.md`
+  (points remaining by day), `review.md`, and `retrospective.md`. The **live board** (daily
+  task status) is the external tracker, not a local file — sync with `/sync-backlog`. The
+  **current sprint** is the highest-numbered `sprint-NN/` folder. Create
   one with `/new-sprint` (or `scrum/sprints/new-sprint.sh`). Keep the folder and
   `velocity-and-metrics.md` in sync.
 - Estimates are **story points** (relative size), never hours — see `scrum/estimation-guide.md`.

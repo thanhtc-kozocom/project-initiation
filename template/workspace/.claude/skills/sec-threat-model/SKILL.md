@@ -11,4 +11,4 @@ description: Use when threat-modeling a feature or system — identifying threat
 3. Rate each by likelihood × impact.
 4. Define a mitigation for each meaningful threat (authn, validation, encryption, rate-limit,
    least privilege, auditing).
-5. Record in `management/decisions/`; feed high risks into `risk-register.md`.
+5. Record in `management/decisions/`; feed high risks into `risk-management.md`.

@@ -17,7 +17,7 @@
 
 1. Read `management/00-README.md` — the project-management home base.
 2. Fill in `management/charter.md` first (why the project exists).
-3. Then `project-plan.md`, `team-raci.md`, `workload-resource.md`, `risk-register.md`.
+3. Then `project-plan.md`, `team-raci.md`, `workload-resource.md`, `risk-management.md`.
 4. Use the slash commands (below) for recurring rituals.
 
 ## Slash commands (run from inside this workspace)

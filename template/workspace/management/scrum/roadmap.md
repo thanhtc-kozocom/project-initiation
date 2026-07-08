@@ -26,4 +26,4 @@ Release:              ▲ v0.1            ▲ v0.2        ▲ v1.0
 
 ## Assumptions & risks affecting the roadmap
 - <e.g. "Assumes 2 engineers at full capacity; a departure pushes v1.0 by ~1 sprint.">
-- Link roadmap-level risks in `../risk-register.md`.
+- Link roadmap-level risks in `../risk-management.md`.

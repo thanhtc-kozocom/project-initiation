@@ -16,8 +16,9 @@ Steps:
 4. Prepare 2–3 questions to get useful feedback from stakeholders.
 5. After the review, capture feedback as new/changed items in `product-backlog.md`.
 6. Record the demo + feedback in this sprint's `scrum/sprints/sprint-NN/review.md`, fill the
-   **Outcome** section of `sprints/sprint-NN/planning.md`, and update `velocity-and-metrics.md`
-   with committed vs. completed points.
+   **Outcome** section of `sprints/sprint-NN/planning.md`, and **append a new row** for this
+   sprint to both tables in `velocity-and-metrics.md` (velocity: committed/completed; flow:
+   commitment accuracy, carry-over, cycle time, scope added). Never overwrite past rows.
 7. Refresh the sprint history: run `scrum/sprints/sprint-index.sh` (updates `index.md`).
 
 Keep the demo about working software and value delivered — that's what a review is for.
