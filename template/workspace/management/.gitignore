@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Temp
+tmp/
+*.tmp
+
+# Integration secrets & generated exports
+scrum/integrations/.env
+scrum/integrations/.env.*
+!scrum/integrations/.env.example
+scrum/integrations/product-backlog.csv

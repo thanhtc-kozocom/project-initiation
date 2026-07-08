@@ -1,0 +1,28 @@
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+target/
+.venv/
+__pycache__/
+
+# Build output
+dist/
+build/
+out/
+*.class
+
+# Logs & temp
+*.log
+tmp/
+.cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
