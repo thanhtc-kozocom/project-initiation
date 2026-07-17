@@ -1,0 +1,11 @@
+# Generated project workspaces.
+# Each is scaffolded by new-project.sh and contains its OWN git repos
+# (management/, backend/, frontend/) — so they are separate projects, not part of
+# this template repo. Never track them here.
+*-workspace/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
